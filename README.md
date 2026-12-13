@@ -1,6 +1,7 @@
 # Tələbələrin kurslara qeydiyyatı - Fərdi SQL layihəsi
 
 - **Ad, Soyad:** Humay Ehmedova
+- **Telebe ID:** M2026200719
 - **DBMS:** PostgreSQL
 
 ## Fayllar
